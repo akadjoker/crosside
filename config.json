@@ -2,7 +2,7 @@
   "Configuration": {
     "Toolchain": {
       "AndroidSdk": "/home/djoker/android/android-sdk",
-      "AndroidNdk": "/home/djoker/android/android-ndk-r27d",
+      "AndroidNdk": "/home/djoker/android/android-ndk-r30",
       "JavaSdk": "/usr/lib/jvm/java-11-openjdk-amd64",
       "BuildTools": "35.0.1",
       "Platform": "android-35",
